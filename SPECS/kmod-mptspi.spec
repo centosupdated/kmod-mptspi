@@ -65,8 +65,6 @@ Provides:         kernel-modules = %{kernel_version}.%{_arch}
 Requires(post):   /usr/sbin/depmod
 Requires(postun): /usr/sbin/depmod
 
-Provides:         %{name} = %{?epoch:%{epoch}:}%{version}-%{release}
-
 
 %description
 This package provides the Fusion MPT SPI Host (%{pkg}) driver.  Compared to the
