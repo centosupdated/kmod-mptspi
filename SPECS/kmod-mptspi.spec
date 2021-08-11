@@ -1,6 +1,6 @@
 %global pkg mptspi
 
-%global kernel_version_min 4.18.0-293.el8
+%global kernel_version_min 4.18.0-80.el8
 
 # To pick a specific kernel use `--define "kernel_version 4.18.0-315.el8"`
 # Otherwise the latest installed kernel-devel version later than
@@ -174,5 +174,5 @@ fi
 * Thu Jul 29 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-326
 - Rebuild for 4.18.0-326.el8
 
-* Fri Jul 23 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18-293
+* Fri Jul 23 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-80
 - Initial version
