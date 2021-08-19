@@ -29,7 +29,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0
-Release:          326%{?dist}
+Release:          331%{?dist}
 Summary:          Fusion MPT SPI Host (%{pkg}) driver
 
 License:          GPLv2
@@ -171,6 +171,9 @@ fi
 
 
 %changelog
+* Thu Aug 19 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-331
+- Rebuild for 4.18.0-331.el8
+
 * Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-326
 - Rebuild for 4.18.0-326.el8
 - Fix provides/requires
