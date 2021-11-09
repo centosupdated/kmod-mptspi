@@ -143,7 +143,7 @@ fi
 * Tue Nov 09 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.80-2
 - Rebuild for 4.18.0-348.el8
 
-* Thu Oct 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.305-1
+* Thu Oct 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.80-1
 - Convert to kABI tracking kmod package (kernel >= 4.18.0-305.7.1.el8)
 - Build 4.18.0-80.el8 for 4.18.0-305.7.1.el8_4
 - Use release number independent of kernel
