@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0.80
-Release:          3%{?dist}
+Release:          4%{?dist}
 Summary:          Fusion MPT SPI Host (%{pkg}) driver
 
 License:          GPLv2
@@ -30,7 +30,7 @@ URL:              https://www.kernel.org/
 Source0:          %{pkg}-%{driver_version}.tar.xz
 Patch1:           0001-add-deprecated-ids.patch
 
-ExclusiveArch:    x86_64 aarch64
+ExclusiveArch:    x86_64 aarch64 ppc64le
 
 BuildRequires:    elfutils-libelf-devel
 BuildRequires:    gcc
@@ -140,6 +140,9 @@ fi
 
 
 %changelog
+* Sat Jan 22 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.80-4
+- Enable ppc64le
+
 * Tue Jan 11 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.80-3
 - Rebuild for 4.18.0-358.el8
 
