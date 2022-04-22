@@ -1,8 +1,8 @@
 %global pkg mptspi
 
-%global driver_version 5.14.0-1.el9
+%global driver_version 5.14.0-79.el9
 
-%global kernel_version 5.14.0-78.el9
+%global kernel_version 5.14.0-79.el9
 
 %global debug_package %{nil}
 
@@ -16,8 +16,8 @@
 
 
 Name:             kmod-%{pkg}
-Version:          5.14.0.1
-Release:          24%{?dist}
+Version:          5.14.0.79
+Release:          1%{?dist}
 Summary:          Fusion MPT SPI Host (%{pkg}) driver
 
 License:          GPLv2
@@ -142,6 +142,9 @@ fi
 
 
 %changelog
+* Fri Apr 22 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.79-1
+- Update to 5.14.0-79.el9
+
 * Wed Apr 13 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.1-24
 - Rebuild for 5.14.0-78.el9
 
