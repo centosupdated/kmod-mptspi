@@ -2,7 +2,7 @@
 
 %global driver_version 4.18.0-80.el8
 
-%global kernel_version 4.18.0-348.el8
+%global kernel_version 4.18.0-372.9.1.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0.80
-Release:          4%{?dist}
+Release:          5%{?dist}
 Summary:          Fusion MPT SPI Host (%{pkg}) driver
 
 License:          GPLv2
@@ -150,6 +150,9 @@ fi
 
 
 %changelog
+* Tue May 10 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.80-5
+- Rebuild for 4.18.0-372.9.1.el8
+
 * Thu Jan 27 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.80-4
 - Add obsoletes for update path
 
